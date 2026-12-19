@@ -4,8 +4,11 @@ CLAUDE.md
 # Archive of old site versions, scripts, and docs
 _archive/
 
-# Data files
+# Data files (except the news source)
 *.json
+!news/src/*.json
+!news/src/history/*.json
+!news/src/images/*.json
 
 # OS files
 .DS_Store

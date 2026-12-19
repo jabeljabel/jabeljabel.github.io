@@ -1,0 +1,292 @@
+[
+ {
+  "n": 1,
+  "slug": "michigan-2015",
+  "kind": "page",
+  "source": "https://events.umich.edu/event/24524",
+  "error": "HTTP Error 403: Forbidden"
+ },
+ {
+  "n": 2,
+  "slug": "harvard-2016",
+  "kind": "page",
+  "source": "https://programs.wcfia.harvard.edu/us-japan/calendar/past_events?month=2016-09&type=month&page=20",
+  "error": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"
+ },
+ {
+  "n": 3,
+  "slug": "ajls-2016",
+  "kind": "pdf",
+  "source": "https://journals.library.brandeis.edu/public/journals/5/AJLSNewsletters/AJLSnewsletter44.pdf",
+  "file": "/Users/jea17/Desktop/JEA WEBSITE/_archive/news/news-images/03-ajls-2016.pdf",
+  "note": "PDF saved; first page to be rendered"
+ },
+ {
+  "n": 4,
+  "slug": "chicago-2016",
+  "kind": "page",
+  "source": "https://ceas.uchicago.edu/digital-humanities-workshop",
+  "candidates": [],
+  "note": "no preview image on page"
+ },
+ {
+  "n": 5,
+  "slug": "nation-aesthetics-2017",
+  "kind": "cover",
+  "source": "9780190622978",
+  "error": "HTTP Error 404: Not Found"
+ },
+ {
+  "n": 6,
+  "slug": "gisday-2019",
+  "kind": "page",
+  "source": "https://sites.psu.edu/gisday/past-events/gis-day-2019/",
+  "candidates": [],
+  "note": "no preview image on page"
+ },
+ {
+  "n": 7,
+  "slug": "information-keywords-2021",
+  "kind": "cover",
+  "source": "9780231198769",
+  "error": "HTTP Error 404: Not Found"
+ },
+ {
+  "n": 8,
+  "slug": "verge-digital-asias-2021",
+  "kind": "page",
+  "source": "https://muse.jhu.edu/issue/45094",
+  "candidates": [],
+  "note": "no preview image on page"
+ },
+ {
+  "n": 9,
+  "slug": "glis-spotlight-2021",
+  "kind": "pdf",
+  "source": "https://glis.la.psu.edu/wp-content/uploads/sites/20/2021/11/November-Newsletter.pdf",
+  "file": "/Users/jea17/Desktop/JEA WEBSITE/_archive/news/news-images/09-glis-spotlight-2021.pdf",
+  "note": "PDF saved; first page to be rendered"
+ },
+ {
+  "n": 10,
+  "slug": "wilson-fellowship-2022",
+  "kind": "page",
+  "source": "https://www.wilsoncenter.org/article/wilson-center-announces-2022-2023-fellowship-class",
+  "candidates": [
+   "https://www.wilsoncenter.org/sites/default/files/styles/og_image/public/media/uploads/images/Wilson%20Fellows%202223_0.jpg"
+  ],
+  "file": "/Users/jea17/Desktop/JEA WEBSITE/_archive/news/news-images/10-wilson-fellowship-2022.jpg",
+  "image_url": "https://www.wilsoncenter.org/sites/default/files/styles/og_image/public/media/uploads/images/Wilson%20Fellows%202223_0.jpg"
+ },
+ {
+  "n": 11,
+  "slug": "ajls-2022",
+  "kind": "pdf",
+  "source": "https://journals.library.brandeis.edu/public/journals/5/AJLSNewsletters/AJLSnewsletter55.pdf",
+  "file": "/Users/jea17/Desktop/JEA WEBSITE/_archive/news/news-images/11-ajls-2022.pdf",
+  "note": "PDF saved; first page to be rendered"
+ },
+ {
+  "n": 12,
+  "slug": "new-real-2023",
+  "kind": "page",
+  "source": "https://www.upress.umn.edu/9781517913915/the-new-real/",
+  "candidates": [
+   "https://minnesota-us.imgix.net/covers/9781517913915.jpg?auto=format&w=298"
+  ],
+  "file": "/Users/jea17/Desktop/JEA WEBSITE/_archive/news/news-images/12-new-real-2023.jpg",
+  "image_url": "https://minnesota-us.imgix.net/covers/9781517913915.jpg?auto=format&w=298"
+ },
+ {
+  "n": 13,
+  "slug": "vanderbilt-2023",
+  "kind": "page",
+  "source": "https://as.vanderbilt.edu/asian-studies/events/",
+  "candidates": [
+   "https://cdn.vanderbilt.edu/vu-cas/wp-content/uploads/sites/50/2023/10/08214511/AS-header-calligraphy4-1024x320.png"
+  ],
+  "file": "/Users/jea17/Desktop/JEA WEBSITE/_archive/news/news-images/13-vanderbilt-2023.png",
+  "image_url": "https://cdn.vanderbilt.edu/vu-cas/wp-content/uploads/sites/50/2023/10/08214511/AS-header-calligraphy4-1024x320.png"
+ },
+ {
+  "n": 14,
+  "slug": "lippit-symposium-2023",
+  "kind": "page",
+  "source": "https://events.la.psu.edu/event/new-book-symposium-jonathan-abel",
+  "error": "HTTP Error 403: Forbidden"
+ },
+ {
+  "n": 15,
+  "slug": "nbn-2023",
+  "kind": "page",
+  "source": "https://newbooksnetwork.com/the-new-real",
+  "candidates": [],
+  "note": "no preview image on page"
+ },
+ {
+  "n": 16,
+  "slug": "hnet-review-2023",
+  "kind": "page",
+  "source": "https://www.h-net.org/reviews/showrev.php?id=59325",
+  "candidates": [],
+  "note": "no preview image on page"
+ },
+ {
+  "n": 17,
+  "slug": "terayama-2023",
+  "kind": "page",
+  "source": "http://miryamsas.com/events/",
+  "candidates": [
+   "http://miryamsas.com/wp-content/uploads/2019/03/Screen-Shot-2019-03-01-at-4.26.15-PM-300x199.png"
+  ],
+  "file": "/Users/jea17/Desktop/JEA WEBSITE/_archive/news/news-images/17-terayama-2023.png",
+  "image_url": "http://miryamsas.com/wp-content/uploads/2019/03/Screen-Shot-2019-03-01-at-4.26.15-PM-300x199.png"
+ },
+ {
+  "n": 18,
+  "slug": "unicode-2024",
+  "kind": "page",
+  "source": "https://sites.google.com/view/japan-studies-at-pitt/Unicode-and-the-Humanities",
+  "candidates": [
+   "https://sites.google.com/sitesv-images-rt/APXyLQct9t7F2Sw_Y0-dK6wz2fzXZF5gQegHLsWZLgqKU4-zVlXdemife2CpdQBu7OqRSwMSn6kys9APJFbG0jbsrcUhv0At5GRRZy5DMN4KOvvRjgaNxov1uoZNbnqIhjEo69zUMACggj4FZo8_0yBOhiy2hsojZR4JG46yhTKSMqZXVQHHxzTGbYlckH8SaSI6dJ-XRlYpm3twe9ESI_oh57unYDuBE-NX3sk0gmmK9VI=w1280"
+  ],
+  "file": "/Users/jea17/Desktop/JEA WEBSITE/_archive/news/news-images/18-unicode-2024.png",
+  "image_url": "https://sites.google.com/sitesv-images-rt/APXyLQct9t7F2Sw_Y0-dK6wz2fzXZF5gQegHLsWZLgqKU4-zVlXdemife2CpdQBu7OqRSwMSn6kys9APJFbG0jbsrcUhv0At5GRRZy5DMN4KOvvRjgaNxov1uoZNbnqIhjEo69zUMACggj4FZo8_0yBOhiy2hsojZR4JG46yhTKSMqZXVQHHxzTGbYlckH8SaSI6dJ-XRlYpm3twe9ESI_oh57unYDuBE-NX3sk0gmmK9VI=w1280"
+ },
+ {
+  "n": 19,
+  "slug": "ut-austin-2024",
+  "kind": "page",
+  "source": "https://notevenpast.org/introducing-cinemap-visualizing-places-of-japanese-film-a-talk-by-jonathan-e-abel/",
+  "candidates": [
+   "https://notevenpast.org/wp-content/uploads/2024/03/Introducing-CineMAP-Visualizing-Places-of-Japanese-Film-A-talk-by-Jonathan-E.-Abel1.png"
+  ],
+  "file": "/Users/jea17/Desktop/JEA WEBSITE/_archive/news/news-images/19-ut-austin-2024.png",
+  "image_url": "https://notevenpast.org/wp-content/uploads/2024/03/Introducing-CineMAP-Visualizing-Places-of-Japanese-Film-A-talk-by-Jonathan-E.-Abel1.png"
+ },
+ {
+  "n": 20,
+  "slug": "cinemap-symposium-2024",
+  "kind": "page",
+  "source": "https://eastasia.wisc.edu/cinemap-japan-beta-a-symposium-location-location-location/",
+  "candidates": [],
+  "note": "no preview image on page"
+ },
+ {
+  "n": 21,
+  "slug": "jjs-review-2024",
+  "kind": "page",
+  "source": "https://muse.jhu.edu/pub/44/article/933808",
+  "candidates": [],
+  "note": "no preview image on page"
+ },
+ {
+  "n": 22,
+  "slug": "dij-tokyo-2024",
+  "kind": "page",
+  "source": "https://www.dijtokyo.org/event/imagined-futures-in-japan-and-beyond/",
+  "candidates": [
+   "https://www.dijtokyo.org/wp-content/uploads/2024/09/ImaginedFutures_Poster.jpg"
+  ],
+  "file": "/Users/jea17/Desktop/JEA WEBSITE/_archive/news/news-images/22-dij-tokyo-2024.jpg",
+  "image_url": "https://www.dijtokyo.org/wp-content/uploads/2024/09/ImaginedFutures_Poster.jpg"
+ },
+ {
+  "n": 23,
+  "slug": "pitt-asia-now-2024",
+  "kind": "page",
+  "source": "https://www.ucis.pitt.edu/events/uciscalendar/day/2024",
+  "error": "<urlopen error timed out>"
+ },
+ {
+  "n": 24,
+  "slug": "jas-review-2025",
+  "kind": "page",
+  "source": "https://read.dukeupress.edu/journal-of-asian-studies/article-abstract/84/1/283/394605/The-New-Real-Media-and-Mimesis-in-Japan-from",
+  "error": "HTTP Error 403: Forbidden"
+ },
+ {
+  "n": 25,
+  "slug": "usc-2025",
+  "kind": "page",
+  "source": "https://calendar.usc.edu/event/jonathan-e-abel-ai-and-the-new-real",
+  "candidates": [
+   "https://localist-images.azureedge.net/photos/48357348603008/square_300/526e1f7e65f3c7b94430ea54bc1fd94ed65bf85f.jpg"
+  ],
+  "file": "/Users/jea17/Desktop/JEA WEBSITE/_archive/news/news-images/25-usc-2025.jpg",
+  "image_url": "https://localist-images.azureedge.net/photos/48357348603008/square_300/526e1f7e65f3c7b94430ea54bc1fd94ed65bf85f.jpg"
+ },
+ {
+  "n": 26,
+  "slug": "kentucky-2025",
+  "kind": "page",
+  "source": "https://globalasias.as.uky.edu/event-type/lecture",
+  "candidates": [],
+  "note": "no preview image on page"
+ },
+ {
+  "n": 27,
+  "slug": "routledge-handbook-2025",
+  "kind": "page",
+  "source": "https://doi.org/10.4324/9781003508229-33",
+  "error": "HTTP Error 403: Forbidden"
+ },
+ {
+  "n": 28,
+  "slug": "cinemap-viz-2026",
+  "kind": "shot",
+  "source": "https://jabeljabel.github.io/cinemapjbeta/",
+  "file": "/Users/jea17/Desktop/JEA WEBSITE/_archive/news/news-images/28-cinemap-viz-2026.png"
+ },
+ {
+  "n": 29,
+  "slug": "pitt-launch-2026",
+  "kind": "page",
+  "source": "https://www.pennsylvasia.com/2026/01/the-crisis-of-humanities-and-future-of.html",
+  "candidates": [
+   "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiVD-iLlOTilupCbzHD4cn2ND-FcO-CfBbxpFun0GbXw5cu1HtOatgOOTahHn0Q8QZVR6CTkEt36Ia-nLV3UZ3-IQIrp8IDlfObhjWvwWz7ZpSNO-GKTvvMIHUf_sJrZF91k0ijT3izS7UfDYIZwjFbJQ3l3gpX3vP2p2_WEx3lHCtjm8ZoaJCAzkNe_Nw/w1200-h630-p-k-no-nu/Modern%20Japanese%20Literary%20Studies%20Pittsburgh.jpg"
+  ],
+  "file": "/Users/jea17/Desktop/JEA WEBSITE/_archive/news/news-images/29-pitt-launch-2026.jpg",
+  "image_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiVD-iLlOTilupCbzHD4cn2ND-FcO-CfBbxpFun0GbXw5cu1HtOatgOOTahHn0Q8QZVR6CTkEt36Ia-nLV3UZ3-IQIrp8IDlfObhjWvwWz7ZpSNO-GKTvvMIHUf_sJrZF91k0ijT3izS7UfDYIZwjFbJQ3l3gpX3vP2p2_WEx3lHCtjm8ZoaJCAzkNe_Nw/w1200-h630-p-k-no-nu/Modern%20Japanese%20Literary%20Studies%20Pittsburgh.jpg"
+ },
+ {
+  "n": 30,
+  "slug": "mjls-2026",
+  "kind": "page",
+  "source": "https://www.jstor.org/content/oa_book_edited/10.3998/mpub.12899731",
+  "candidates": [],
+  "note": "no preview image on page"
+ },
+ {
+  "n": 31,
+  "slug": "state-of-field-2026",
+  "kind": "shot",
+  "source": "https://jabeljabel.github.io/japanese-lit-studies/",
+  "file": "/Users/jea17/Desktop/JEA WEBSITE/_archive/news/news-images/31-state-of-field-2026.png"
+ },
+ {
+  "n": 32,
+  "slug": "complit-history-2026",
+  "kind": "shot",
+  "source": "https://jabeljabel.github.io/comparative-lit-computational-history/",
+  "file": "/Users/jea17/Desktop/JEA WEBSITE/_archive/news/news-images/32-complit-history-2026.png"
+ },
+ {
+  "n": 33,
+  "slug": "verso-karatani-2026",
+  "kind": "page",
+  "source": "https://www.versobooks.com/products/3476-the-end-of-modern-literature",
+  "candidates": [
+   "http://www.versobooks.com/cdn/shop/files/getimage_e151500c-6da4-4ed8-a7c3-943c96793ee1.jpg?v=1794202906"
+  ],
+  "file": "/Users/jea17/Desktop/JEA WEBSITE/_archive/news/news-images/33-verso-karatani-2026.jpg",
+  "image_url": "https://www.versobooks.com/cdn/shop/files/getimage_e151500c-6da4-4ed8-a7c3-943c96793ee1.jpg?v=1794202906"
+ },
+ {
+  "n": 34,
+  "slug": "ancillary-review-2026",
+  "kind": "page",
+  "source": "https://ancillaryreviewofbooks.org/2026/09/24/throwing-in-the-textual-towel/",
+  "error": "HTTP Error 403: Forbidden"
+ }
+]

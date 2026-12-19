@@ -1,0 +1,206 @@
+[
+ {
+  "post": 1,
+  "file": "01-michigan-2015.jpg",
+  "source": "University of Michigan CJS event page (preview image)",
+  "link": "https://events.umich.edu/event/24524"
+ },
+ {
+  "post": 2,
+  "file": "02-harvard-2016.png",
+  "source": "Reischauer Institute logo (rijs.fas.harvard.edu)",
+  "link": "https://rijs.fas.harvard.edu/"
+ },
+ {
+  "post": 3,
+  "file": "03-ajls-2016.png",
+  "source": "AJLS Newsletter 44, first page",
+  "link": "https://journals.library.brandeis.edu/public/journals/5/AJLSNewsletters/AJLSnewsletter44.pdf"
+ },
+ {
+  "post": 4,
+  "file": "04-chicago-2016.png",
+  "source": "Screenshot: University of Chicago CEAS workshop page",
+  "link": "https://ceas.uchicago.edu/digital-humanities-workshop"
+ },
+ {
+  "post": 5,
+  "file": "05-nation-aesthetics-2017.jpg",
+  "source": "Book cover (Google Books)",
+  "link": "https://www.kojinkaratani.com/en/bks/books.html"
+ },
+ {
+  "post": 6,
+  "file": "06-gisday-2019.png",
+  "source": "Screenshot: Penn State GIS Day 2019 page",
+  "link": "https://sites.psu.edu/gisday/past-events/gis-day-2019/"
+ },
+ {
+  "post": 7,
+  "file": "07-information-keywords-2021.jpg",
+  "source": "Book cover (Columbia University Press page)",
+  "link": "https://cup.columbia.edu/book/information/9780231198769"
+ },
+ {
+  "post": 8,
+  "file": "08-verge-digital-asias-2021.png",
+  "source": "Verge 7.2 cover (Penn State Global Asias site)",
+  "link": "https://sites.psu.edu/vergeglobalasias/2021/12/10/issue-7-2-digital-asias-fall-2021/"
+ },
+ {
+  "post": 9,
+  "file": "09-glis-spotlight-2021.png",
+  "source": "GLIS newsletter, November 2021, first page",
+  "link": "https://glis.la.psu.edu/wp-content/uploads/sites/20/2021/11/November-Newsletter.pdf"
+ },
+ {
+  "post": 10,
+  "file": "10-wilson-fellowship-2022.png",
+  "source": "Wilson Center logo (wilsoncenter.org)",
+  "link": "https://www.wilsoncenter.org/"
+ },
+ {
+  "post": 11,
+  "file": "11-ajls-2022.png",
+  "source": "AJLS Newsletter 55, first page",
+  "link": "https://journals.library.brandeis.edu/public/journals/5/AJLSNewsletters/AJLSnewsletter55.pdf"
+ },
+ {
+  "post": 12,
+  "file": "12-new-real-2023.jpg",
+  "source": "Book cover (University of Minnesota Press page)",
+  "link": "https://www.upress.umn.edu/9781517913915/the-new-real/"
+ },
+ {
+  "post": 13,
+  "file": "13-vanderbilt-2023.png",
+  "source": "Vanderbilt Asian Studies events page (preview image)",
+  "link": "https://as.vanderbilt.edu/asian-studies/events/"
+ },
+ {
+  "post": 14,
+  "file": "14-lippit-symposium-2023.jpg",
+  "source": "Screenshot: Penn State Liberal Arts event page",
+  "link": "https://events.la.psu.edu/event/new-book-symposium-jonathan-abel"
+ },
+ {
+  "post": 15,
+  "file": "15-nbn-2023.png",
+  "source": "Screenshot: New Books Network episode page",
+  "link": "https://newbooksnetwork.com/the-new-real"
+ },
+ {
+  "post": 16,
+  "file": "16-hnet-review-2023.jpg",
+  "source": "The New Real cover (reused)",
+  "link": "https://www.h-net.org/reviews/showrev.php?id=59325"
+ },
+ {
+  "post": 17,
+  "file": "17-terayama-2023.png",
+  "source": "UW–Madison Center for East Asian Studies logo (eastasia.wisc.edu)",
+  "link": "https://eastasia.wisc.edu/"
+ },
+ {
+  "post": 18,
+  "file": "18-unicode-2024.png",
+  "source": "University of Pittsburgh logo (conference page preview image)",
+  "link": "https://sites.google.com/view/japan-studies-at-pitt/Unicode-and-the-Humanities"
+ },
+ {
+  "post": 19,
+  "file": "19-ut-austin-2024.png",
+  "source": "Not Even Past write-up graphic",
+  "link": "https://notevenpast.org/introducing-cinemap-visualizing-places-of-japanese-film-a-talk-by-jonathan-e-abel/"
+ },
+ {
+  "post": 20,
+  "file": "20-cinemap-symposium-2024.png",
+  "source": "Screenshot: UW-Madison CEAS symposium page",
+  "link": "https://eastasia.wisc.edu/cinemap-japan-beta-a-symposium-location-location-location/"
+ },
+ {
+  "post": 21,
+  "file": "21-jjs-review-2024.jpg",
+  "source": "The New Real cover (reused)",
+  "link": "https://muse.jhu.edu/pub/44/article/933808"
+ },
+ {
+  "post": 22,
+  "file": "22-dij-tokyo-2024.jpg",
+  "source": "DIJ Tokyo workshop poster (preview image)",
+  "link": "https://www.dijtokyo.org/event/imagined-futures-in-japan-and-beyond/"
+ },
+ {
+  "post": 23,
+  "file": "23-pitt-asia-now-2024.png",
+  "source": "University of Pittsburgh logo (reused from 18)",
+  "link": "https://www.ucis.pitt.edu/asc/"
+ },
+ {
+  "post": 24,
+  "file": "24-jas-review-2025.jpg",
+  "source": "The New Real cover (reused)",
+  "link": "https://read.dukeupress.edu/journal-of-asian-studies/article-abstract/84/1/283/394605/The-New-Real-Media-and-Mimesis-in-Japan-from"
+ },
+ {
+  "post": 25,
+  "file": "25-usc-2025.jpg",
+  "source": "USC event page (preview image)",
+  "link": "https://calendar.usc.edu/event/jonathan-e-abel-ai-and-the-new-real"
+ },
+ {
+  "post": 26,
+  "file": "26-kentucky-2025.png",
+  "source": "Screenshot: University of Kentucky lecture listing (cropped)",
+  "link": "https://globalasias.as.uky.edu/event-type/lecture"
+ },
+ {
+  "post": 27,
+  "file": "27-routledge-handbook-2025.jpg",
+  "source": "Book cover (Taylor & Francis page preview image)",
+  "link": "https://doi.org/10.4324/9781003508229-33"
+ },
+ {
+  "post": 28,
+  "file": "28-cinemap-viz-2026.png",
+  "source": "Screenshot: live CineMAP Japan Beta site",
+  "link": "https://jabeljabel.github.io/cinemapjbeta/"
+ },
+ {
+  "post": 29,
+  "file": "29-pitt-launch-2026.jpg",
+  "source": "Pitt Asian Studies Center announcement (preview image)",
+  "link": "https://www.pennsylvasia.com/2026/01/the-crisis-of-humanities-and-future-of.html"
+ },
+ {
+  "post": 30,
+  "file": "30-mjls-2026.jpg",
+  "source": "Book cover (University of Michigan Press page)",
+  "link": "https://press.umich.edu/Books/M/Modern-Japanese-Literary-Studies"
+ },
+ {
+  "post": 31,
+  "file": "31-state-of-field-2026.png",
+  "source": "Screenshot: live Japanese Literary Studies visualizations",
+  "link": "https://jabeljabel.github.io/japanese-lit-studies/"
+ },
+ {
+  "post": 32,
+  "file": "32-complit-history-2026.png",
+  "source": "Screenshot: live CompLit computational history site",
+  "link": "https://jabeljabel.github.io/comparative-lit-computational-history/"
+ },
+ {
+  "post": 33,
+  "file": "33-verso-karatani-2026.jpg",
+  "source": "Book cover (Verso page preview image)",
+  "link": "https://www.versobooks.com/products/3476-the-end-of-modern-literature"
+ },
+ {
+  "post": 34,
+  "file": "34-ancillary-review-2026.png",
+  "source": "Screenshot: Ancillary Review of Books review page (cropped)",
+  "link": "https://ancillaryreviewofbooks.org/2026/09/24/throwing-in-the-textual-towel/"
+ }
+]

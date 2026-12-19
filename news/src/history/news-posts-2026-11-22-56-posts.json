@@ -1,0 +1,875 @@
+[
+{
+"id": "2026-ancillary-review",
+"date": "2026-09-24",
+"when": "September 24, 2026",
+"type": "Review",
+"title": "First review of <em>The End of Modern Literature</em>",
+"blurb": "Bruce J. Krajewski reviewed the Verso volume in the <em>Ancillary Review of Books</em> under the title “Throwing in the Textual Towel,” taking up Karatani’s thesis that the modern novel has ended and the volume’s responses to it.",
+"img": "news-images/34-ancillary-review-2026.png",
+"imgLink": "https://ancillaryreviewofbooks.org/2026/09/24/throwing-in-the-textual-towel/",
+"alt": "Ancillary Review of Books review page",
+"links": [
+[
+"Read the review in the <em>Ancillary Review of Books</em>",
+"https://ancillaryreviewofbooks.org/2026/09/24/throwing-in-the-textual-towel/"
+]
+]
+},
+{
+"id": "2026-verso-karatani",
+"date": "2026-08-18",
+"when": "August 18, 2026",
+"type": "Publication",
+"title": "Karatani’s <em>The End of Modern Literature</em> from Verso",
+"blurb": "Verso published Karatani Kōjin’s <em>The End of Modern Literature: On Permanent Revolution</em>, which I co-edited with Hiroki Yoshikuni and Yoshiki Tajiri. Karatani’s essay appears with responses from Fredric Jameson, Bruce Robbins, Kenneth W. Warren, Gauri Viswanathan, Andrew Gibson, Young-il Cho, Yoshiki Tajiri, Michael K. Bourdaghs and me. My essay asks what Karatani’s “end of literature” can tell us about the arrival of AI novels in Japan.",
+"img": "news-images/33-verso-karatani-2026.jpg",
+"imgLink": "https://www.versobooks.com/products/3476-the-end-of-modern-literature",
+"alt": "Cover of The End of Modern Literature",
+"links": [
+[
+"Verso book page",
+"https://www.versobooks.com/products/3476-the-end-of-modern-literature"
+],
+[
+"Advance notice on <em>Progressive Geographies</em>, June 13, 2026",
+"https://progressivegeographies.com/2026/06/13/kojin-karatani-the-end-of-modern-literature-on-permanent-revolution-eds-jonathan-e-abel-yoshiki-tajiri-and-hiroki-yoshikuni-verso-august-2026/"
+]
+]
+},
+{
+"id": "2026-complit-history",
+"date": "2026-05-29",
+"when": "May 29, 2026",
+"type": "Project",
+"title": "A Computational History of Comparative Literature",
+"blurb": "I launched an interactive computational history of comparative literature in North America, visualizing the discipline’s growth and its changing interests.",
+"img": "news-images/32-complit-history-2026.png",
+"imgLink": "https://jabeljabel.github.io/comparative-lit-computational-history/",
+"alt": "Screenshot of the Computational History of Comparative Literature site",
+"links": [
+[
+"Explore the project",
+"https://jabeljabel.github.io/comparative-lit-computational-history/"
+]
+]
+},
+{
+"id": "2026-state-of-field",
+"date": "2026-03-11",
+"when": "March 11, 2026",
+"type": "Project",
+"title": "State of the Field: Visualizing Japanese Literary Studies",
+"blurb": "The interactive companion to <em>Modern Japanese Literary Studies</em> went live: network maps and charts of dissertations, scholars and topics that let readers explore the data behind “Stating the Field.”",
+"img": "news-images/31-state-of-field-2026.png",
+"imgLink": "https://jabeljabel.github.io/japanese-lit-studies/",
+"alt": "Screenshot of the Japanese Literary Studies visualizations",
+"links": [
+[
+"Japanese Literary Studies: Interactive Visualizations",
+"https://jabeljabel.github.io/japanese-lit-studies/"
+]
+]
+},
+{
+"id": "2026-mjls",
+"date": "2026-03-01",
+"when": "March 2026",
+"type": "Publication",
+"title": "<em>Modern Japanese Literary Studies</em>, open access",
+"blurb": "<em>Modern Japanese Literary Studies</em>, co-edited with Seth Jacobowitz, is out from the University of Michigan Press and free to read. Sixteen scholars in North America, Asia and Europe take stock of the field since the late 1990s. Our introduction, “Stating the Field,” maps the shifts in canon, method, media studies, translation and Japanophone literature.",
+"img": "news-images/30-mjls-2026.jpg",
+"imgLink": "https://press.umich.edu/Books/M/Modern-Japanese-Literary-Studies",
+"alt": "Cover of Modern Japanese Literary Studies",
+"links": [
+[
+"Read it free on JSTOR",
+"https://www.jstor.org/content/oa_book_edited/10.3998/mpub.12899731"
+]
+]
+},
+{
+"id": "2026-pitt-launch",
+"date": "2026-02-03",
+"when": "February 3, 2026",
+"type": "Talk",
+"title": "The Crisis of the Humanities and the Future of Japanese Studies",
+"blurb": "Seth Jacobowitz and I launched <em>Modern Japanese Literary Studies</em> with a public conversation at the University of Pittsburgh, co-sponsored by Pitt’s Asian Studies Center and Carnegie Mellon. We talked about what the book argues and about the pressures and possibilities facing the field now.",
+"img": "news-images/29-pitt-launch-2026.jpg",
+"imgLink": "https://www.pennsylvasia.com/2026/01/the-crisis-of-humanities-and-future-of.html",
+"alt": "Pitt Asian Studies Center event image",
+"links": [
+[
+"Pitt Asian Studies Center announcement",
+"https://www.pennsylvasia.com/2026/01/the-crisis-of-humanities-and-future-of.html"
+]
+]
+},
+{
+"id": "2026-cinemap-viz",
+"date": "2026-01-03",
+"when": "January 3, 2026",
+"type": "Project",
+"title": "CineMAP Japan visualizations go live",
+"blurb": "The CineMAP: Japan Beta visualizations went online: interactive maps and charts built on the film-location database, including views that cluster films by series and franchise. They turn the data behind the 2024 beta into something anyone can explore in a browser.",
+"img": "news-images/28-cinemap-viz-2026.png",
+"imgLink": "https://jabeljabel.github.io/cinemapjbeta/",
+"alt": "Screenshot of CineMAP Japan Beta",
+"links": [
+[
+"CineMAP: Japan Beta visualizations",
+"https://jabeljabel.github.io/cinemapjbeta/"
+]
+]
+},
+{
+"id": "2025-routledge",
+"date": "2025-06-01",
+"when": "2025",
+"type": "Publication",
+"title": "Japanese Twitterature in the new <em>Routledge Handbook</em>",
+"blurb": "My chapter “Japanese Twitterature: Global Media, Formal Innovation, Cultural Différance” appears, revised, in the second edition of the <em>Routledge Handbook of Modern Japanese Literature</em>. It looks at what the 140-character novel tells us about literary form when it travels through global media.",
+"img": "news-images/27-routledge-handbook-2025.jpg",
+"imgLink": "https://doi.org/10.4324/9781003508229-33",
+"alt": "Cover of the Routledge Handbook of Modern Japanese Literature",
+"links": [
+[
+"The chapter",
+"https://doi.org/10.4324/9781003508229-33"
+]
+]
+},
+{
+"id": "2025-kentucky",
+"date": "2025-04-18",
+"when": "April 18, 2025",
+"type": "Talk",
+"title": "Keynote at the Kentucky Foreign Language Conference",
+"blurb": "I gave a keynote at the Kentucky Foreign Language Conference, co-sponsored by the University of Kentucky’s Global Asias Program. That year’s theme was language and literature in a world of AI.",
+"img": "news-images/26-kentucky-2025.png",
+"imgLink": "https://globalasias.as.uky.edu/event-type/lecture",
+"alt": "University of Kentucky Global Asias lecture listing",
+"links": [
+[
+"University of Kentucky Global Asias lectures",
+"https://globalasias.as.uky.edu/event-type/lecture"
+]
+]
+},
+{
+"id": "2025-usc",
+"date": "2025-03-27",
+"when": "March 27, 2025",
+"type": "Talk",
+"title": "AI and <em>The New Real</em> at USC",
+"blurb": "At USC’s Shinso Ito Center I gave “AI and The New Real.” I read Kudan Rie’s Akutagawa Prize novel <em>Tokyo-to Dōjō-tō</em> (<em>Sympathy Tower Tokyo</em>), written partly with generative AI, through Karatani Kōjin’s modes of exchange. I argued that the novel stages the failure of new modes of exchange, in the form of an AI that polices speech and reshapes prisons and thought.",
+"img": "news-images/25-usc-2025.jpg",
+"imgLink": "https://calendar.usc.edu/event/jonathan-e-abel-ai-and-the-new-real",
+"alt": "USC event image",
+"links": [
+[
+"USC event page",
+"https://calendar.usc.edu/event/jonathan-e-abel-ai-and-the-new-real"
+]
+]
+},
+{
+"id": "2025-jas-review",
+"date": "2025-02-01",
+"when": "February 2025",
+"type": "Review",
+"title": "<em>The New Real</em> in the <em>Journal of Asian Studies</em>",
+"blurb": "The <em>Journal of Asian Studies</em> reviewed <em>The New Real</em>, calling it a combination of “fascinating (micro)historical data with a careful theorization.” The review sums up the book’s claim that the new real arrives when the media hype no longer holds.",
+"img": "news-images/24-jas-review-2025.jpg",
+"imgLink": "https://read.dukeupress.edu/journal-of-asian-studies/article-abstract/84/1/283/394605/The-New-Real-Media-and-Mimesis-in-Japan-from",
+"alt": "Cover of The New Real",
+"links": [
+[
+"Review in <em>JAS</em> 84.1",
+"https://read.dukeupress.edu/journal-of-asian-studies/article-abstract/84/1/283/394605/The-New-Real-Media-and-Mimesis-in-Japan-from"
+]
+]
+},
+{
+"id": "2024-pitt-asia-now",
+"date": "2024-10-31",
+"when": "October 31, 2024",
+"type": "Talk",
+"title": "Asia Now at Pitt",
+"blurb": "I spoke in the University of Pittsburgh’s Asia Now series, hosted by the Asian Studies Center and GSPIA, on media, marketing and mimesis in Japan, drawing on <em>The New Real</em>.",
+"img": "news-images/23-pitt-asia-now-2024.png",
+"imgLink": "https://www.ucis.pitt.edu/asc/",
+"alt": "University of Pittsburgh logo",
+"links": [
+[
+"University of Pittsburgh UCIS calendar",
+"https://www.ucis.pitt.edu/events/uciscalendar/day/2024"
+]
+]
+},
+{
+"id": "2024-dij-tokyo",
+"date": "2024-10-15",
+"when": "October 2024",
+"type": "Conference",
+"title": "Imagined Futures in Tokyo",
+"blurb": "At “Imagined Futures in Japan and Beyond,” a workshop of the German Institute for Japanese Studies and the German Centre for Research and Innovation in Tokyo, I gave “Posting the Future in the Present: Imagination as Manifest Destiny” on the panel “Futures in the Making.” The talk is on the DIJ’s YouTube channel.",
+"img": "news-images/22-dij-tokyo-2024.jpg",
+"imgLink": "https://www.dijtokyo.org/event/imagined-futures-in-japan-and-beyond/",
+"alt": "Imagined Futures in Japan and Beyond workshop poster",
+"links": [
+[
+"DIJ Tokyo event page",
+"https://www.dijtokyo.org/event/imagined-futures-in-japan-and-beyond/"
+],
+[
+"Video",
+"https://www.youtube.com/watch?v=DCmOqdan1ss"
+]
+]
+},
+{
+"id": "2024-cinemap-symposium",
+"date": "2024-05-04",
+"when": "May 4, 2024",
+"type": "Event",
+"title": "CineMAP Japan Beta launch symposium",
+"blurb": "We launched the beta of CineMAP Japan with a one-day symposium at UW–Madison, “Location, Location, Location.” Scholars tried out the database of thousands of Japanese films and their locations (1897–2020) and discussed what spatial thinking adds to film history, urban history and pop-culture pilgrimage. Sponsors were UCLA’s Yanai Initiative, the AAS Northeast Asia Council and UW’s Center for East Asian Studies.",
+"img": "news-images/20-cinemap-symposium-2024.png",
+"imgLink": "https://eastasia.wisc.edu/cinemap-japan-beta-a-symposium-location-location-location/",
+"alt": "UW–Madison symposium page",
+"links": [
+[
+"UW–Madison Center for East Asian Studies page",
+"https://eastasia.wisc.edu/cinemap-japan-beta-a-symposium-location-location-location/"
+]
+]
+},
+{
+"id": "2024-ut-austin",
+"date": "2024-02-12",
+"when": "February 12, 2024",
+"type": "Talk",
+"title": "Introducing CineMAP at UT Austin",
+"blurb": "UT Austin’s JapanLAB and Institute for Historical Studies invited me to introduce CineMAP: Visualizing Places of Japanese Film. <em>Not Even Past</em> wrote up the talk, including what the map shows about <em>Family Game</em> (1983), Godzilla locations, and the many Nikkatsu films of 1955–65 shot along the Odakyu line.",
+"img": "news-images/19-ut-austin-2024.png",
+"imgLink": "https://notevenpast.org/introducing-cinemap-visualizing-places-of-japanese-film-a-talk-by-jonathan-e-abel/",
+"alt": "Not Even Past write-up graphic",
+"links": [
+[
+"UT Austin event page",
+"https://liberalarts.utexas.edu/history/events/ihs-talk-introducing-cinemap-visualizing-places-of-japanese-film-shinemapputoha-heka-ri-ben-ying-huanoroke-deto-chang-suowo-ke-shi-huasuru"
+],
+[
+"Write-up in <em>Not Even Past</em>",
+"https://notevenpast.org/introducing-cinemap-visualizing-places-of-japanese-film-a-talk-by-jonathan-e-abel/"
+]
+]
+},
+{
+"id": "2024-unicode",
+"date": "2024-02-03",
+"when": "February 3, 2024",
+"type": "Conference",
+"title": "The pleasures and horrors of mojibake",
+"blurb": "At “Unicode and the Humanities,” hosted by Pitt and Carnegie Mellon, I gave “Bugs as Features of an Un-unified Code: The Pleasures and Horrors of Mojibake” on the “Before Unicode” panel. Members of the Unicode Consortium spoke alongside humanists about what character encoding means for culture.",
+"img": "news-images/18-unicode-2024.png",
+"imgLink": "https://sites.google.com/view/japan-studies-at-pitt/Unicode-and-the-Humanities",
+"alt": "University of Pittsburgh logo",
+"links": [
+[
+"“Unicode and the Humanities” conference page",
+"https://sites.google.com/view/japan-studies-at-pitt/Unicode-and-the-Humanities"
+]
+]
+},
+{
+"id": "2023-terayama",
+"date": "2023-11-03",
+"when": "November 3–4, 2023",
+"type": "Conference",
+"title": "Terayama and the Feel of Media at UW–Madison",
+"blurb": "I joined Steve Ridgely, Miryam Sas, Hanajiri Ryūichi, Horie Hidefumi and others from Japan and the US at an international symposium on Terayama Shūji at UW–Madison, “Terayama and the Feel of Media.” The papers later appeared in Japanese in a volume of the KAKEN research project behind the meeting.",
+"img": "news-images/17-terayama-2023.png",
+"imgLink": "https://eastasia.wisc.edu/",
+"alt": "UW–Madison Center for East Asian Studies logo",
+"links": [
+[
+"Event listing",
+"http://miryamsas.com/events/"
+]
+]
+},
+{
+"id": "2023-hnet-review",
+"date": "2023-09-01",
+"when": "September 2023",
+"type": "Review",
+"title": "H-Net reviews <em>The New Real</em>",
+"blurb": "Adam Manfredi reviewed the book for H-Sci-Med-Tech, praising its detailed case studies of media reception in Japan over 150 years and its broader model of how media are adopted.",
+"img": "news-images/16-hnet-review-2023.jpg",
+"imgLink": "https://www.h-net.org/reviews/showrev.php?id=59325",
+"alt": "Cover of The New Real",
+"links": [
+[
+"Adam Manfredi’s review on H-Net",
+"https://www.h-net.org/reviews/showrev.php?id=59325"
+]
+]
+},
+{
+"id": "2023-nbn",
+"date": "2023-04-28",
+"when": "April 28, 2023",
+"type": "Media",
+"title": "On the New Books Network",
+"blurb": "I talked with Nathan Hopson about <em>The New Real</em>: the moment when hyped “newer, better, more realistic” media become part of daily life and turn into the new real. We went from stereographs and the phonograph to television, video games and emoji. It was my second New Books Network interview, ten years after the one on <em>Redacted</em>.",
+"img": "news-images/15-nbn-2023.png",
+"imgLink": "https://newbooksnetwork.com/the-new-real",
+"alt": "New Books Network episode page",
+"links": [
+[
+"Listen to the episode",
+"https://newbooksnetwork.com/the-new-real"
+]
+]
+},
+{
+"id": "2023-lippit-symposium",
+"date": "2023-04-07",
+"when": "April 7, 2023",
+"type": "Event",
+"title": "A book symposium with Akira Lippit",
+"blurb": "Penn State’s Department of Asian Studies held a symposium on <em>The New Real</em>, with Akira Lippit of the University of Southern California in conversation with me about the book. The hybrid event took place in Old Botany.",
+"img": "news-images/14-lippit-symposium-2023.jpg",
+"imgLink": "https://events.la.psu.edu/event/new-book-symposium-jonathan-abel",
+"alt": "Penn State Liberal Arts event page",
+"links": [
+[
+"Penn State Liberal Arts event page",
+"https://events.la.psu.edu/event/new-book-symposium-jonathan-abel"
+]
+]
+},
+{
+"id": "2023-vanderbilt",
+"date": "2023-03-27",
+"when": "March 27, 2023",
+"type": "Talk",
+"title": "Why Nipper barks in Japanese, at Vanderbilt",
+"blurb": "Vanderbilt’s Asian Studies program invited me to present the new book under the title “Welcome to the New Real: Why Nipper Barks in Japanese.” Nipper, the dog listening to the gramophone, opens the book’s story of media, marketing and mimesis.",
+"img": "news-images/13-vanderbilt-2023.png",
+"imgLink": "https://as.vanderbilt.edu/asian-studies/events/",
+"alt": "Vanderbilt Asian Studies events",
+"links": [
+[
+"Vanderbilt Asian Studies events",
+"https://as.vanderbilt.edu/asian-studies/events/"
+]
+]
+},
+{
+"id": "2023-new-real",
+"date": "2023-03-01",
+"when": "Early 2023",
+"type": "Publication",
+"title": "<em>The New Real</em> is out",
+"blurb": "<em>The New Real: Media and Mimesis in Japan from Stereographs to Emoji</em> is out from the University of Minnesota Press, and free to read on Manifold. It is a history of how new media were received in Japan, from nineteenth-century stereoscopes to twenty-first-century emoji, and it argues that mimesis, both as representation and as mimicry, sits at the heart of what we mean by “media.”",
+"img": "news-images/12-new-real-2023.jpg",
+"imgLink": "https://www.upress.umn.edu/9781517913915/the-new-real/",
+"alt": "Cover of The New Real",
+"links": [
+[
+"University of Minnesota Press",
+"https://www.upress.umn.edu/9781517913915/the-new-real/"
+],
+[
+"Open access on Manifold",
+"https://manifold.umn.edu/projects/the-new-real"
+],
+[
+"Penn State Comparative Literature news, March 31, 2023",
+"https://complit.la.psu.edu/news/congratulations-to-jonathan-abel-2/"
+]
+]
+},
+{
+"id": "2022-ajls",
+"date": "2022-05-15",
+"when": "May 2022",
+"type": "Conference",
+"title": "Covid cultures in Japanese Twitterature at AJLS",
+"blurb": "At the Association for Japanese Literary Studies meeting at UCLA I presented “Viral Literature in Real-Time: Covid Cultures in Japanese Twitterature, or JLit in the Time of Corona.” It followed Japanese micro-fiction on social media as it responded to the pandemic in real time.",
+"img": "news-images/11-ajls-2022.png",
+"imgLink": "https://journals.library.brandeis.edu/public/journals/5/AJLSNewsletters/AJLSnewsletter55.pdf",
+"alt": "AJLS Newsletter 55, first page",
+"links": [
+[
+"AJLS Newsletter 55 (PDF), with the program",
+"https://journals.library.brandeis.edu/public/journals/5/AJLSNewsletters/AJLSnewsletter55.pdf"
+]
+]
+},
+{
+"id": "2022-wilson",
+"date": "2022-05-01",
+"when": "2022",
+"type": "Fellowship",
+"title": "Wilson Center Fellowship for <em>Subtitling the World</em>",
+"blurb": "The Wilson Center named me to its 2022–23 fellowship class, one of 18 scholars and practitioners, to work on “Subtitling the World: Fake News, Fictional Truth, and Social Media.” The project reads a decade of Japanese micro-blog literature to ask how fiction works in times of crisis, and how it shapes political opinion and ideas of truth.",
+"img": "news-images/10-wilson-fellowship-2022.png",
+"imgLink": "https://www.wilsoncenter.org/",
+"alt": "Wilson Center logo",
+"links": [
+[
+"Wilson Center press release",
+"https://www.wilsoncenter.org/article/wilson-center-announces-2022-2023-fellowship-class"
+]
+]
+},
+{
+"id": "2021-verge",
+"date": "2021-10-01",
+"when": "Fall 2021",
+"type": "Publication",
+"title": "Guest-editing “Digital Asias” for <em>Verge</em>",
+"blurb": "Joseph Jonghyun Jeon and I co-edited a special issue of <em>Verge: Studies in Global Asias</em> on Digital Asias, with our introduction “Unfolding Digital Asias.” The essays range from game studies to photography and online cultures. The issue grew out of Penn State’s Digital Asias Summer Institute.",
+"img": "news-images/08-verge-digital-asias-2021.png",
+"imgLink": "https://sites.psu.edu/vergeglobalasias/2021/12/10/issue-7-2-digital-asias-fall-2021/",
+"alt": "Cover of Verge 7.2",
+"links": [
+[
+"<em>Verge</em> 7.2 on Project MUSE",
+"https://muse.jhu.edu/issue/45094"
+]
+]
+},
+{
+"id": "2021-information",
+"date": "2021-01-15",
+"when": "January 2021",
+"type": "Publication",
+"title": "<em>Information: Keywords</em> from Columbia University Press",
+"blurb": "<em>Information: Keywords</em>, which I co-edited with Michele Kennerly and Samuel Frederick, gathers essays by critics across the humanities on key terms of information. The premise is that information is a humanistic problem as much as a technical one.",
+"img": "news-images/07-information-keywords-2021.jpg",
+"imgLink": "https://cup.columbia.edu/book/information/9780231198769",
+"alt": "Cover of Information: Keywords",
+"links": [
+[
+"The book",
+"https://doi.org/10.7312/kenn19876"
+]
+]
+},
+{
+"id": "2019-gisday",
+"date": "2019-11-13",
+"when": "Fall 2019",
+"type": "Talk",
+"title": "Teaching film with CINEmap at Penn State GIS Day",
+"blurb": "At Penn State’s GIS Day 2019 I gave a short presentation, “Teaching Film with CINEmap: A Pedagogical View on Geotagging Global Cinema,” about using film-location mapping as a classroom tool for thinking about cinema and place.",
+"img": "news-images/06-gisday-2019.png",
+"imgLink": "https://sites.psu.edu/gisday/past-events/gis-day-2019/",
+"alt": "Penn State GIS Day 2019 page",
+"links": [
+[
+"GIS Day 2019 program",
+"https://sites.psu.edu/gisday/past-events/gis-day-2019/"
+]
+]
+},
+{
+"id": "2017-nation-aesthetics",
+"date": "2017-06-01",
+"when": "2017",
+"type": "Publication",
+"title": "Karatani Kōjin’s <em>Nation and Aesthetics</em> in English",
+"blurb": "Oxford University Press published <em>Nation and Aesthetics: On Kant and Freud</em>, which I translated with Hiroki Yoshikuni and Darwin Tsen and for which I wrote the preface “One Karatani, Indivisible.” Karatani reads modern society as a knot of capital, nation and state, and asks how aesthetics helped tie it. Ian Balfour reviewed the book in <em>Postmodern Culture</em>.",
+"img": "news-images/05-nation-aesthetics-2017.jpg",
+"imgLink": "https://www.kojinkaratani.com/en/bks/books.html",
+"alt": "Cover of Nation and Aesthetics",
+"links": [
+[
+"Ian Balfour’s review in <em>Postmodern Culture</em>",
+"https://www.pomoculture.org/?p=9900"
+]
+]
+},
+{
+"id": "2016-chicago",
+"date": "2016-11-11",
+"when": "November 11–12, 2016",
+"type": "Conference",
+"title": "Collecting data at Chicago’s Digital Japan workshop",
+"blurb": "At “The Impact of the Digital on Japanese Studies” at the University of Chicago, I talked about the practical problems of a team collecting data. My example was CINEmap, the project geotagging film scenes so that places on screen can be reconnected to places in the world.",
+"img": "news-images/04-chicago-2016.png",
+"imgLink": "https://ceas.uchicago.edu/digital-humanities-workshop",
+"alt": "University of Chicago CEAS workshop page",
+"links": [
+[
+"University of Chicago CEAS workshop page",
+"https://ceas.uchicago.edu/digital-humanities-workshop"
+]
+]
+},
+{
+"id": "2016-harvard",
+"date": "2016-02-12",
+"when": "February 12, 2016",
+"type": "Talk",
+"title": "Critical digital humanism at Harvard’s Japan Forum",
+"blurb": "I returned to Harvard’s Reischauer Institute, where I had been a postdoctoral fellow, to give the Japan Forum talk “Critical Digital Humanism and Japanese Twitterature after 3/11.” The talk asked what a critical, humanist digital method looks like when the objects of study are tweets written in the middle of a disaster.",
+"img": "news-images/02-harvard-2016.png",
+"imgLink": "https://rijs.fas.harvard.edu/",
+"alt": "Reischauer Institute logo",
+"links": [
+[
+"The Reischauer Institute’s poster for the talk (Google Arts & Culture)",
+"https://artsandculture.google.com/asset/critical-digital-humanism-and-japanese-twitterature-after-3-11/9QFB8hvD99KpoA"
+]
+]
+},
+{
+"id": "2015-michigan",
+"date": "2015-11-15",
+"when": "November 2015",
+"type": "Talk",
+"title": "Japanese Twitterature after 3-11 at Michigan",
+"blurb": "I spoke at Michigan’s Center for Japanese Studies on “Japanese Twitterature after 3-11: Social Media Fictions and the Subtitle for the Real.” The talk looked at 140-character fictions posted under #twnovel in the days after March 11, 2011, when fictional tweets gave readers stories they could not find elsewhere. It was also an early look at the book then in progress, <em>The New Real</em>.",
+"img": "news-images/01-michigan-2015.jpg",
+"imgLink": "https://events.umich.edu/event/24524",
+"alt": "University of Michigan event image",
+"links": [
+[
+"University of Michigan Center for Japanese Studies event page",
+"https://events.umich.edu/event/24524"
+]
+]
+},
+{
+"id": "2014-banned-books",
+"date": "2014-09-24",
+"when": "September 24, 2014",
+"type": "Event",
+"title": "A banned books semester",
+"iweb": "banned-books-and-films",
+"blurb": "That fall I helped organize a Banned Books Film Festival (nine films over a weekend at the State Theatre in State College, free and open to the public), took part in an overnight Banned Books Week marathon reading on the lawn of Pattee Library, and taught a course on banned books.",
+"img": "iweb:shapeimage_1.jpg",
+"alt": "Banned Books Film Festival banner"
+},
+{
+"id": "2014-acla-big-data",
+"date": "2014-04-23",
+"when": "April 23, 2014",
+"type": "Publication",
+"title": "“Big Data” for the ACLA’s Ideas of the Decade",
+"blurb": "For the American Comparative Literature Association’s report on the state of the discipline, I wrote the “Big Data” entry in its Ideas of the Decade series. My argument: big data and digital humanities cannot threaten the traditional humanities; they can only inform them, as tools on the order of indexes, footnotes and notecards.",
+"img": "pre2015/acla-2014.svg",
+"imgLink": "https://stateofthediscipline.acla.org/entry/big-data",
+"alt": "ACLA logo",
+"links": [
+[
+"Read the entry",
+"https://stateofthediscipline.acla.org/entry/big-data"
+]
+]
+},
+{
+"id": "2014-japan-forum",
+"date": "2014-07-01",
+"when": "July 2014",
+"type": "Publication",
+"title": "<em>Japan Forum</em>: Beyond Fukushima",
+"blurb": "<em>Japan Forum</em> 26.3, a special issue titled “Beyond Fukushima: Culture, Media, and Meaning from Catastrophe,” opens with my introduction, “The Measures of Waves.” Rather than treating 3/11 as a rupture that brought a new reality, the issue reads the disasters against Japan’s long history of catastrophe and asks what reflection on the past and action in the present should look like.",
+"img": "pre2015/japan-forum-2014.jpg",
+"imgLink": "https://www.tandfonline.com/toc/rjfo20/26/3",
+"alt": "Cover of Japan Forum",
+"links": [
+[
+"“Introduction: The Measures of Waves”",
+"https://www.tandfonline.com/doi/abs/10.1080/09555803.2014.916337"
+]
+]
+},
+{
+"id": "2014-reframing-311",
+"date": "2014-04-05",
+"when": "April 5, 2014",
+"type": "Conference",
+"title": "Reframing 3.11 at UC Berkeley",
+"blurb": "At Berkeley’s symposium “Reframing 3.11: Cinema, Literature, and Media after Fukushima,” I gave “Letters, Quake, Media: Comparing 1923 with 2011,” on how pundits and theorists talked about disaster and media after the Great Kantō Earthquake and after the triple catastrophe of 3/11.",
+"img": "pre2015/reframing-311-2014.jpg",
+"imgLink": "https://ieas.berkeley.edu/reframing-311-cinema-literature-and-media-after-fukushima",
+"alt": "Reframing 3.11 conference banner",
+"links": [
+[
+"Berkeley Institute of East Asian Studies program",
+"https://ieas.berkeley.edu/reframing-311-cinema-literature-and-media-after-fukushima"
+]
+]
+},
+{
+"id": "2014-book-advice",
+"date": "2014-03-23",
+"when": "March 23, 2014",
+"type": "Media",
+"title": "Advice on turning a dissertation into a book",
+"iweb": "book-advice",
+"blurb": "Asked for advice on academic publishing, I suggested one easily overlooked route: matching a first book to an established series. Series editors are scholars who see gaps in their fields, and they can become inside advocates for a manuscript that fills one.",
+"img": "iweb:_attachment_id_572.jpg",
+"alt": "Jonathan Abel speaking"
+},
+{
+"id": "2014-redactionary",
+"date": "2014-03-06",
+"when": "March 6, 2014",
+"type": "Publication",
+"title": "“Redactionary Global Modernism: Kisses in Imperial Japan”",
+"iweb": "redactionary-global-modernism-kisses-in-imperial-japan",
+"blurb": "My article in <em>Modernism/modernity</em> 21.1 follows the kiss through Japanese censorship, from Rodin to postcards and pulp magazines. I cut the kissing from the <em>Redacted</em> manuscript and then expanded the research, so the article tells the story of the whole book in miniature. A companion gallery collects the images.",
+"img": "iweb:kiss_book2-preview.png",
+"alt": "Censored illustration from the archive"
+},
+{
+"id": "2013-jf-fellowship",
+"date": "2013-06-01",
+"when": "2013",
+"type": "Fellowship",
+"title": "Japan Foundation Fellowship",
+"blurb": "The Japan Foundation named me a 2013 fellow for research in Japan on “The New Real: Marketing, Rhetoric, and Media in an Age of Cynicism,” the project that became <em>The New Real</em>.",
+"img": "pre2015/jf-fellowship-2013.svg",
+"imgLink": "https://www.jpf.go.jp/e/project/intel/study/fellowship/2013/americas.html",
+"alt": "Japan Foundation logo",
+"links": [
+[
+"Japan Foundation list of 2013 fellows",
+"https://www.jpf.go.jp/e/project/intel/study/fellowship/2013/americas.html"
+]
+]
+},
+{
+"id": "2013-global-japan",
+"date": "2013-11-20",
+"when": "November 20, 2013",
+"type": "Project",
+"title": "Global Japan Project website launch",
+"iweb": "global-japan-project-website-launch",
+"blurb": "The Global Japan Project at Penn State, funded by the Japan Foundation, launched its website. The project aims to expand Japanese studies by forging lasting links through research and teaching, within the university, with the local community, and between the United States and Japan.",
+"img": "iweb:The_Global_Japan_Project_At_Penn_State_copy.jpg",
+"alt": "Global Japan Project at Penn State"
+},
+{
+"id": "2013-collecting-asias",
+"date": "2013-09-27",
+"when": "September 27, 2013",
+"type": "Event",
+"title": "Collecting Asia/s",
+"iweb": "collecting-asias",
+"blurb": "A two-day symposium at Penn State examined the limits, contours and contents of what has been categorized as “Asia” or “Asian,” with scholars from many disciplines and eras. Papers were considered for a special issue of <em>Verge: Studies in Global Asias</em>.",
+"img": "iweb:05000003.png",
+"alt": "Library stacks"
+},
+{
+"id": "2013-nbn-redacted",
+"date": "2013-04-02",
+"when": "April 2013",
+"type": "Media",
+"title": "<em>Redacted</em> on New Books in East Asian Studies",
+"iweb": "new-books-in-east-asian-studies",
+"blurb": "Carla Nappi interviewed me about <em>Redacted: The Archives of Censorship in Transwar Japan</em> for the New Books Network, talking through how censors’ traces survive in a transnational archive of marks, symbols and conspicuous absences.",
+"img": "iweb:jonathan-e-abel-redacted-the-archives-of-censorship-in-transwar-japan-university.jpg",
+"alt": "New Books Network logo"
+},
+{
+"id": "2013-tls",
+"date": "2013-02-15",
+"when": "February 15, 2013",
+"type": "Review",
+"title": "<em>Redacted</em> in the <em>TLS</em>",
+"iweb": "from-the-tls",
+"blurb": "Alexander Jacoby reviewed <em>Redacted</em> in the <em>Times Literary Supplement</em>, calling it an original and important book on the mechanics of censorship in Japan across the war, and noting its corrective to the assumption that 1945 marked a clean break.",
+"img": "iweb:Tls-logo.jpg",
+"alt": "TLS logo"
+},
+{
+"id": "2013-japan-times",
+"date": "2013-01-06",
+"when": "January 6, 2013",
+"type": "Review",
+"title": "<em>Redacted</em> in the <em>Japan Times</em>",
+"iweb": "complex-tales-of-censorship-in-20th-century-japan",
+"blurb": "Mark Schilling reviewed <em>Redacted</em> in the <em>Japan Times</em>, praising its argument that the reality of censorship was more complex than a story of evil censors and heroic writers. It was the first review, and it placed the book alongside Kirsten Cather’s.",
+"img": "iweb:www.japantimes.co.jpg",
+"alt": "Japan Times logo"
+},
+{
+"id": "2012-theme-park",
+"date": "2012-10-13",
+"when": "October 13, 2012",
+"type": "Publication",
+"title": "Theme Park Nation: Gulliver’s Japan",
+"iweb": "theme-park-nation-japan-as-virtual-space",
+"blurb": "If a theme park is a space where people gather to dream a collective dream, nation-states have long been theme parks, and modern Japan a theme park par excellence. My essay “Gulliver in Japan in Gulliver’s Japan: Or, How to Translate the Nation as Virtual, Possible, and Embedded,” for <em>Poetica</em>’s special issue on translation and transmediation (edited by Atsuko Sakaki), asks how Japanese translators handled Swift’s virtualized Japan. I first gave it at the AJLS meeting at Ohio State.",
+"img": "iweb:DSCF0043.jpg",
+"alt": "Gulliver statue near Mount Fuji"
+},
+{
+"id": "2012-kiss-censor",
+"date": "2012-03-02",
+"when": "March 2, 2012",
+"type": "Talk",
+"title": "Kiss and Censor at the Munk School, Toronto",
+"iweb": "kiss-and-censor",
+"blurb": "At the University of Toronto’s Munk School of Global Affairs I gave “Kiss and Censor: Redactionary Aesthetics in Transwar Japan.” With film, the kiss troubled censors around the world; a kiss was never just a kiss, and the censors knew it. The talk read the kiss in modern Japan as a visible sign of censorship’s deepest effects.",
+"img": "iweb:Untitled_9_copy.jpg",
+"alt": "Postwar magazine cover"
+},
+{
+"id": "2011-summer-wars",
+"date": "2011-12-01",
+"when": "December 2011",
+"type": "Review",
+"title": "Reviewing <em>Summer Wars</em> for <em>Mechademia</em>",
+"iweb": "real-world-virtual-world-one-world-is-enough-for-all-of-us",
+"blurb": "My review of Hosoda Mamoru’s <em>Summer Wars</em>, “Real World, Virtual World: One World Is Enough for All of Us,” appeared on the <em>Mechademia</em> site. The film is like a pop song you can’t shake: familiar at first, then infectious once its differences appear.",
+"img": "iweb:droppedImage-7.jpg",
+"alt": "Mechademia review page"
+},
+{
+"id": "2011-cool-japan",
+"date": "2011-10-27",
+"when": "November 2011",
+"type": "Publication",
+"title": "Can Cool Japan save post-disaster Japan?",
+"iweb": "can-cool-japan-save-post-disaster-japan-on-the-possibilities",
+"blurb": "My article in the <em>International Journal of Japanese Sociology</em> 20.1 considers Cool Japan in light of catastrophe: first through a phenomenology of cool and of Cool Japanology, then through a reading of <em>Summer Wars</em> and its rendition of disaster.",
+"img": "",
+"tile": "International Journal of Japanese Sociology",
+"alt": ""
+},
+{
+"id": "2011-roth",
+"date": "2011-04-03",
+"when": "April 2011",
+"type": "Conference",
+"title": "Philip Roth in Japan, at the ACLA",
+"iweb": "how-to-finally-ghetto-ize-the-wandering-jew-in-a-genre",
+"blurb": "At the ACLA I gave “How to Finally Ghetto-ize the Wandering Jew in a Genre,” reading Philip Roth through the Japanese I-novel. Reading Roth through the genre strips the work of its coat of Jewishness without varnishing it with world literariness, and brings I-novel theory back to its roots in European confession.",
+"img": "iweb:tumblr_kxwzxmvORy1qzs6veo1_500.jpg",
+"alt": "Philip Roth"
+},
+{
+"id": "2011-karatani-3d",
+"date": "2011-04-01",
+"when": "April 2011",
+"type": "Conference",
+"title": "Karatani in 3D, at the ACLA",
+"iweb": "karatani-in-3d",
+"blurb": "Taking a cue from Karatani’s reading of parallax in Kant, this ACLA paper resisted the usual story of two Karatanis, before and after a “turn,” and argued instead for a unified view of his work in higher definition.",
+"img": "iweb:karatani2l.jpg",
+"alt": "Karatani Kōjin speaking"
+},
+{
+"id": "2011-nyt-azuma",
+"date": "2011-03-17",
+"when": "March 17, 2011",
+"type": "Publication",
+"title": "Translating Azuma Hiroki for the <em>New York Times</em>",
+"blurb": "Days after the March 11 earthquake, Shion Kono and I translated Azuma Hiroki’s op-ed “For a Change, Proud to Be Japanese” for the <em>New York Times</em> and served as go-betweens with the paper’s editors. Azuma later posted the Japanese original on his blog with thanks to us both.",
+"img": "pre2015/nyt-azuma-2011.png",
+"imgLink": "https://www.nytimes.com/2011/03/17/opinion/17azuma.html",
+"alt": "New York Times logo",
+"links": [
+[
+"The op-ed in the <em>New York Times</em>",
+"https://www.nytimes.com/2011/03/17/opinion/17azuma.html"
+],
+[
+"Azuma’s blog post with the Japanese original (in Japanese)",
+"https://hazuma.hatenablog.com/entry/20110322"
+]
+]
+},
+{
+"id": "2011-weatherhead",
+"date": "2011-01-15",
+"when": "2010–2011",
+"type": "Award",
+"title": "<em>Redacted</em> wins the Weatherhead First Book Award",
+"blurb": "<em>Redacted: The Archives of Censorship in Transwar Japan</em> won the 2010–2011 First Book Award of Columbia University’s Weatherhead East Asian Institute, which supports the publication of a young scholar’s first book in the Institute’s series. The book appeared from the University of California Press in 2012.",
+"img": "pre2015/redacted-award-2011.jpg",
+"imgLink": "https://www.ucpress.edu/books/redacted/hardcover",
+"alt": "Cover of Redacted",
+"links": [
+[
+"University of California Press book page",
+"https://www.ucpress.edu/books/redacted/hardcover"
+]
+]
+},
+{
+"id": "2010-japanese-imagination",
+"date": "2010-08-28",
+"when": "August 28, 2010",
+"type": "Publication",
+"title": "<em>The Future of Japanese Imagination</em> (NHK Books)",
+"iweb": "the-future-of-japanese-imagination",
+"blurb": "NHK Books published <em>Nihonteki sōzōryoku no mirai: Kūru japanorojī no kanōsei</em>, edited by Azuma Hiroki, from the Tokyo symposium on Cool Japanology. My chapter is “Kūru japanorojī no kanōsei to hikanōsei” (The Possibilities and Impossibilities of a Cool Japanology), and the volume includes the discussion with Azuma, Heather Bowen-Struyk, Miyadai Shinji, Mōri Yoshitaka and Steffi Richter.",
+"img": "iweb:ref_dp_image_z_0_ie_UTF8_n_465392_s_books.jpg",
+"alt": "Cover of Nihonteki sōzōryoku no mirai"
+},
+{
+"id": "2010-cool-japanology",
+"date": "2010-03-06",
+"when": "March 6–7, 2010",
+"type": "Conference",
+"title": "The Futures of Cool Japanology, Tokyo",
+"iweb": "the-futures-of-cool-japanology",
+"blurb": "I helped plan and spoke at “The Futures of Cool Japanology,” a two-day international symposium at the Center for the Study of World Civilizations at Tokyo Tech. My talk was “On the Fringe of Cool Japan,” alongside critics and artists whose star power was a little overwhelming.",
+"img": "iweb:shapeimage_2.jpg",
+"alt": "Symposium flyer"
+},
+{
+"id": "2010-perversion",
+"date": "2010-01-29",
+"when": "December 2009",
+"type": "Publication",
+"title": "<em>Perversion and Modern Japan</em>",
+"iweb": "psychoanalysis-literature-culture",
+"blurb": "Routledge published <em>Perversion and Modern Japan: Psychoanalysis, Literature, Culture</em>, edited by Nina Cornyetz and J. Keith Vincent, with my chapter “Packaging Desires: The Unmentionables of Japanese Film.” The volume argues that psychoanalytic reading offers real insight into how “Japan” itself works as a psychic object.",
+"img": "iweb:9780415469104.jpg",
+"alt": "Cover of Perversion and Modern Japan"
+},
+{
+"id": "2009-asahi",
+"date": "2009-08-03",
+"when": "August 3, 2009",
+"type": "Media",
+"title": "The <em>Asahi</em> covers Prange discoveries",
+"iweb": "asahi-covers-prange-discoveries",
+"blurb": "On my third trip to the Prange Collection of Occupation-era censored materials, I identified about 300 fragments deleted from published novels, and the national papers in Japan were interested. The <em>Asahi Shimbun</em> reported on censorship found in seven works by Dazai Osamu.",
+"img": "iweb:091004-1.jpg",
+"alt": "Censored book cover from the Prange Collection"
+},
+{
+"id": "2009-otaku",
+"date": "2009-04-24",
+"when": "April 2009",
+"type": "Publication",
+"title": "Azuma Hiroki’s <em>Otaku</em> in English",
+"blurb": "The University of Minnesota Press published <em>Otaku: Japan’s Database Animals</em>, Azuma Hiroki’s influential book on otaku culture and postmodernity, which I translated with Shion Kono. We wrote the translators’ introduction.",
+"img": "pre2015/otaku-2009.jpg",
+"imgLink": "https://www.upress.umn.edu/9780816653522/otaku/",
+"alt": "Cover of Otaku: Japan's Database Animals",
+"links": [
+[
+"Publication announcement, April 24, 2009",
+"https://mailman.yale.edu/pipermail/kinejapan/2009-April/061900.html"
+],
+[
+"University of Minnesota Press",
+"https://www.upress.umn.edu/9780816653522/otaku/"
+]
+]
+}
+]
