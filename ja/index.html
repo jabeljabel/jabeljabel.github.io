@@ -210,6 +210,7 @@ referrerPolicy="no-referrer-when-downgrade"></a></div></noscript>
 fetch("https://ipinfo.io/json?token=992f2d449061e3")
   .then(function(r){ return r.json(); })
   .then(function(d){
+    if (d.org && window.clarity) window.clarity("set", "institution", d.org.replace(/^AS\d+\s+/, ""));
     if(typeof umami !== "undefined"){
       umami.track("geolocation", {
         country: d.country || "",
